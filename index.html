@@ -1,0 +1,233 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Laxmi I Kumbar | Personal Website</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f7fb;
+    color: #263746;
+    line-height: 1.7;
+}
+
+header {
+    background: linear-gradient(120deg, #17324d, #298b83);
+    color: white;
+    text-align: center;
+    padding: 65px 15px;
+}
+
+header h1 {
+    font-size: 38px;
+    margin-bottom: 10px;
+}
+
+header p {
+    font-size: 18px;
+}
+
+nav {
+    background: white;
+    padding: 16px;
+    text-align: center;
+    position: sticky;
+    top: 0;
+}
+
+nav a {
+    text-decoration: none;
+    color: #17324d;
+    font-weight: bold;
+    margin: 10px;
+}
+
+nav a:hover {
+    color: #298b83;
+}
+
+.container {
+    max-width: 950px;
+    margin: auto;
+    padding: 20px;
+}
+
+section {
+    background: white;
+    padding: 28px;
+    margin: 22px 0;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px #00000010;
+}
+
+h2 {
+    color: #298b83;
+    margin-bottom: 15px;
+    border-bottom: 2px solid #e5efed;
+    padding-bottom: 8px;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 15px;
+}
+
+.card {
+    background: #edf6f4;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+.card h3 {
+    color: #17324d;
+    margin-bottom: 8px;
+}
+
+ul {
+    padding-left: 22px;
+}
+
+footer {
+    background: #17324d;
+    color: white;
+    text-align: center;
+    padding: 25px;
+    margin-top: 25px;
+}
+
+@media(max-width:600px) {
+    header h1 {
+        font-size: 29px;
+    }
+
+    nav a {
+        display: inline-block;
+        margin: 5px;
+        font-size: 13px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>Laxmi I Kumbar</h1>
+    <p>Civil Engineering Student | Learner | Creative Thinker</p>
+</header>
+
+<nav>
+    <a href="#about">About</a>
+    <a href="#education">Education</a>
+    <a href="#activities">Social Activities</a>
+    <a href="#interests">Interests</a>
+    <a href="#hobbies">Hobbies</a>
+    <a href="#achievements">Achievements</a>
+</nav>
+
+<div class="container">
+
+<section id="about">
+    <h2>About Me</h2>
+    <p>
+        Hello! I am Laxmi I Kumbar, a civil engineering
+        student. I am passionate about learning new things,
+        creativity and personal development. I believe in
+        working hard and improving my knowledge and skills.
+    </p>
+</section>
+
+<section id="education">
+    <h2>My Education</h2>
+    <div class="cards">
+        <div class="card">
+            <h3>SSLC</h3>
+            <p>Completed with 92.16%.</p>
+        </div>
+        <div class="card">
+            <h3>2nd PUC</h3>
+            <p>Completed with 83%.</p>
+        </div>
+        <div class="card">
+            <h3>Current Education</h3>
+            <p>Currently learning Civil Engineering.</p>
+        </div>
+    </div>
+</section>
+
+<section id="activities">
+    <h2>Social Activities</h2>
+    <p>
+        I believe in kindness and helping others.
+        I like helping needy people and elderly people
+        whenever possible. I believe that small acts
+        of kindness can make a positive difference
+        in society.
+    </p>
+</section>
+
+<section id="interests">
+    <h2>My Interests</h2>
+    <ul>
+        <li>Writing</li>
+        <li>Reading novels</li>
+        <li>Watching movies</li>
+    </ul>
+</section>
+
+<section id="hobbies">
+    <h2>My Hobbies</h2>
+    <div class="cards">
+        <div class="card">
+            <h3>Listening to Music</h3>
+            <p>Music helps me relax and enjoy my free time.</p>
+        </div>
+        <div class="card">
+            <h3>Drawing</h3>
+            <p>Drawing helps me express my creativity.</p>
+        </div>
+        <div class="card">
+            <h3>Painting</h3>
+            <p>Painting allows me to explore colours and art.</p>
+        </div>
+    </div>
+</section>
+
+<section id="achievements">
+    <h2>My Achievements</h2>
+    <ul>
+        <li>Successfully completed SSLC with 92.16%.</li>
+        <li>Successfully completed 2nd PUC with 83%.</li>
+        <li>Continuing my education in Civil Engineering.</li>
+    </ul>
+</section>
+
+<section>
+    <h2>My Goal</h2>
+    <p>
+        My goal is to become a knowledgeable and
+        responsible civil engineer, continue learning
+        and contribute positively to society.
+    </p>
+</section>
+
+</div>
+
+<footer>
+    <p>© 2026 Laxmi I Kumbar</p>
+    <p>Personal Website | Essentials of IT Project</p>
+</footer>
+
+</body>
+</html>
